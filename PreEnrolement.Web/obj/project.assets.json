@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "PreEnrolement.Shared/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/PreEnrolement.Shared.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/PreEnrolement.Shared.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PreEnrolement.Shared/1.0.0": {
+      "type": "project",
+      "path": "../PreEnrolement.Shared/PreEnrolement.Shared.csproj",
+      "msbuildProject": "../PreEnrolement.Shared/PreEnrolement.Shared.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "PreEnrolement.Shared >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/pacy/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj",
+      "projectName": "PreEnrolement.Web",
+      "projectPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj",
+      "packagesPath": "/home/pacy/.nuget/packages/",
+      "outputPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/pacy/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj": {
+              "projectPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

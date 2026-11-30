@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj": {}
+  },
+  "projects": {
+    "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj",
+        "projectName": "PreEnrolement.Shared",
+        "projectPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj",
+        "packagesPath": "/home/pacy/.nuget/packages/",
+        "outputPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/pacy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj",
+        "projectName": "PreEnrolement.Web",
+        "projectPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/PreEnrolement.Web.csproj",
+        "packagesPath": "/home/pacy/.nuget/packages/",
+        "outputPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Web/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/pacy/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj": {
+                "projectPath": "/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/PreEnrolement.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.133/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

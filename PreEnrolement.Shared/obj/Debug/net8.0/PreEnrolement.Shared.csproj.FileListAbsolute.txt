@@ -1,0 +1,11 @@
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/bin/Debug/net8.0/PreEnrolement.Shared.deps.json
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/bin/Debug/net8.0/PreEnrolement.Shared.dll
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/bin/Debug/net8.0/PreEnrolement.Shared.pdb
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.AssemblyInfoInputs.cache
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.AssemblyInfo.cs
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.csproj.CoreCompileInputs.cache
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.dll
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/refint/PreEnrolement.Shared.dll
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/PreEnrolement.Shared.pdb
+/home/pacy/PreEnrolementCNI/PreEnrolement.Shared/obj/Debug/net8.0/ref/PreEnrolement.Shared.dll

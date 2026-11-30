@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/PreEnrolement.Api.props" />
+</Project>
